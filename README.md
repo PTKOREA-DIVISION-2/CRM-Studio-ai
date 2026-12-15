@@ -10,3 +10,12 @@ CRM AI 에셋 생성 AI 레포지토리입니다.
 - `eval/` 카피 평가
 
 백엔드와의 경계를 정한 뒤 이 레포로 옮깁니다.
+
+## 커밋 전 비밀값 검사
+
+레포가 public이라 비밀값은 올라가기 전에 막는다. 처음 한 번 설치하면 커밋할 때마다 gitleaks가 스테이징된 내용을 검사한다.
+
+```bash
+brew install gitleaks
+git config core.hooksPath .githooks
+```

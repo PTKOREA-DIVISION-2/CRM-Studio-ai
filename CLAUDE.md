@@ -22,4 +22,5 @@
 - 브랜치는 `type/#이슈번호` (예: `feat/#12`, `fix/#7`).
 - 커밋 메시지는 `type: 한국어로 한 일`. type은 `feat` `fix` `refactor` `perf` `docs` `test` `chore` `ci`.
 - PR 본문은 `.github/pull_request_template.md`를 따르고 `close #이슈번호`를 적는다.
+- 커밋할 때 `.githooks/pre-commit`(gitleaks)이 돈다. `--no-verify`로 건너뛰지 않는다. 걸리면 그 값을 지우고 다시 커밋한다.
 - 코드에 주석을 남기지 않는다. 이름과 구조로 뜻이 드러나게 쓴다.

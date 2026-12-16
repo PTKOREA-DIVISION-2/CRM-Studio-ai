@@ -1,0 +1,127 @@
+{
+  "target_id": "P1",
+  "persona": "주말마다 트레일 러닝과 스쿠버 다이빙을 즐기는 30대 아웃도어 마니아",
+  "mood": "WARM",
+  "product_name": "Galaxy Watch Ultra 2",
+  "colors": "티타늄 실버 #6D6F73, 티타늄 그레이 #3F4348",
+  "pods": [
+    {
+      "name": "디자인",
+      "key": "pod1",
+      "spec": "이전 모델 대비 슬림해진 실루엣, 가볍고 충격에 강한 티타늄 바디, 정교하게 다듬어진 베젤과 입체적 테두리의 일체감, 직관적인 버튼, 에어 포켓 구조의 마린 밴드, 컬러 2종(티타늄 실버, 티타늄 그레이)",
+      "visual": "거친 암벽이나 흙먼지 속에서도 끄떡없는 가볍고 단단한 티타늄 바디와 마린 밴드의 스포티한 클로즈업"
+    },
+    {
+      "name": "성능",
+      "key": "pod2",
+      "spec": "스냅드래곤® 웨어 엘리트 플랫폼, 800mAh 대용량 배터리(전작 대비 35% 증가), 최대 60시간 사용(AOD ON 기준 / OFF 시 최대 80시간), 갤럭시 워치 최초 고주파 고속 충전, 국제 다이빙 표준 EN13319 인증(최대 수심 40m 지원), IP69K·IPX8 방수 및 IP6X 방진, 수심 100m 방수(10 ATM), 밀스펙(MIL-STD-810H) 인증, -20℃~55℃ 극한 온도 작동, Wear OS 7 기반",
+      "visual": "물방울이 튀는 역동적인 수중 환경이나 심해 속에서 안정적으로 작동하고 있는 갤럭시 워치의 모습"
+    },
+    {
+      "name": "디스플레이",
+      "key": "pod3",
+      "spec": "스마트워치 사상 최초 최대 5,000니트 밝기, 38.5mm(1.52인치) 대화면, 직사광선 및 수중 환경에서도 선명한 야외 시인성",
+      "visual": "눈부신 직사광선이 내리쬐는 트레일 코스 정상에서 화면이 반사 없이 선명하게 빛나는 연출"
+    },
+    {
+      "name": "헬스",
+      "key": "pod4",
+      "spec": "수면 패턴·심박수 모니터링 및 맞춤형 수면 코칭, 수면 무호흡 징후 감지(PPG 센서 혈중 산소포화도 측정), 오늘의 컨디션 에너지 점수, PPG 센서 기반 혈압 측정, 심장 건강 점수 및 혈관 스트레스 측정, 트레일 러닝 경사 가이드, 과거 기록과 비교하는 실시간 경주 기능, 사이클링 센서 직접 연결 및 머신러닝 기반 개인화 FTP 산출, 최대 180m 전달되는 86dB 긴급 SOS 사이렌",
+      "visual": "어두운 수면실이나 러닝 코스에서 손목에 착용되어 실시간으로 건강 정보를 모니터링하는 모습"
+    },
+    {
+      "name": "AI",
+      "key": "pod5",
+      "spec": "Google Gemini 탑재, 터치 없이 즉시 호출하는 '손목 올려 말하기' 제스처, 조깅·라이딩 중 핸즈프리 음성 제어(날씨 확인, 플레이리스트 재생, 회복 알림 설정), 머신러닝 기반 사이클링 맞춤형 FTP 정밀 산출",
+      "visual": "자전거 핸들을 잡은 채 화면을 터치하지 않고 손목을 올려 자연스럽게 음성으로 명령을 내리는 라이더의 장면"
+    }
+  ],
+  "profile": {
+    "device_noun": "rugged smartwatch with a cushion-shaped case",
+    "device_rules": "- Cushion-shaped body (square with curved sides) made of titanium, in [제품 컬러].\n- Circular bezel on top of the cushion body, marked with subtle 10-minute interval numbers (10 to 90) and an orange triangle index at the 12 o'clock position.\n- Right side: three distinct physical buttons. The center button is a prominent crown accented with an orange ring. The top and bottom buttons are wide, flat, and silver/metallic.\n- Back side: round glossy glass sensor area with a ring of circular LED sensors, surrounded by a brushed titanium backplate with engraved product text.\n- Marine band: thick, structured rubber strap with distinctive large ventilation holes (air pockets) in a double-column layout and a metallic buckle.",
+    "screen_rules": "Display abstract circular watch face elements: bold analog watch hands, numeric complication rings, and simple progress arcs. No readable brand logos or actual text characters.",
+    "check": "cushion-shaped case with circular bezel · three physical buttons on the right with orange-ringed center crown · marine band with double-column ventilation holes",
+    "edit_rules": "- Keep the unique cushion-shaped body and circular bezel configuration exactly as shown in the product images.\n- Maintain the right-side button configuration: three buttons, with the center one having a distinctive orange ring.\n- The strap must be the marine band with its characteristic dual-row air pockets, matching the requested color style.",
+    "photo_slots": [
+      {
+        "key": "angled_front",
+        "label": "대각선 앞면",
+        "caption": "[Product reference — ANGLED FRONT view with strap. Showing the cushion body, circular bezel, and marine band style.]",
+        "required": true
+      },
+      {
+        "key": "back_view",
+        "label": "뒷면 센서",
+        "caption": "[Product reference — BACK view with strap. Showing the circular health sensor array and the metallic buckle of the band.]",
+        "required": true
+      },
+      {
+        "key": "front_flat",
+        "label": "정면",
+        "caption": "[Product reference — STRAIGHT FRONT view. Showing the circular screen inside the cushion body and bezel alignment.]",
+        "required": true
+      },
+      {
+        "key": "side_view",
+        "label": "우측면",
+        "caption": "[Product reference — RIGHT SIDE profile view. Showing the exact thickness, metallic top/bottom buttons, and orange-ringed center crown.]",
+        "required": true
+      },
+      {
+        "key": "color_lineup",
+        "label": "컬러 라인업",
+        "caption": "[Color swatch — TWO devices showing different body and accent colors. Apply ONLY the selected color scheme.]",
+        "required": false
+      },
+      {
+        "key": "device_only",
+        "label": "본체 정면",
+        "caption": "[Product reference — FRONT view without straps. Showing the watch head unit alone.]",
+        "required": false
+      }
+    ],
+    "states": [
+      {
+        "key": "angled_front",
+        "label": "대각선 앞면",
+        "brief_hint": "대각선 정면에서 바라본 모습, 화면과 밴드가 함께 보임",
+        "rules": "# This view: ANGLED FRONT\n- The watch head is rotated at a 3/4 angle, displaying both the screen and the side buttons on the right.\n- The marine band curves naturally behind the watch head, showing its dual-row air pockets.\n- The screen displays active abstract dial elements.",
+        "shows_screen": true,
+        "orientation": "any",
+        "photos": [
+          "angled_front",
+          "front_flat"
+        ]
+      },
+      {
+        "key": "front_flat",
+        "label": "정면",
+        "brief_hint": "기기를 정면에서 똑바로 바라본 모습, 화면이 수평으로 위치함",
+        "rules": "# This view: STRAIGHT FRONT\n- The watch face is perfectly flat and parallel to the camera.\n- Bezel numbers and the orange triangle at 12 o'clock are upright and centered.\n- The strap extends vertically from the top and bottom of the cushion body.",
+        "shows_screen": true,
+        "orientation": "portrait",
+        "photos": [
+          "front_flat",
+          "device_only"
+        ]
+      },
+      {
+        "key": "side_view",
+        "label": "우측면",
+        "brief_hint": "오른쪽 측면에서 바라본 모습, 버튼 3개의 배열이 강조됨",
+        "rules": "# This view: RIGHT SIDE PROFILE\n- Shows the side profile of the cushion body and circular bezel.\n- The three buttons on the right are aligned horizontally: flat top button, orange-ringed center crown, flat bottom button.\n- The strap forms a circular loop extending downwards from the lugs.",
+        "shows_screen": false,
+        "orientation": "landscape",
+        "photos": [
+          "side_view"
+        ]
+      }
+    ],
+    "reference_color": "티타늄 실버",
+    "color_slot": "color_lineup",
+    "copy_terms": "Galaxy Watch Ultra 2, 스냅드래곤® 웨어 엘리트, 마린 밴드, 에너지 점수, SOS 사이렌, Gemini",
+    "pod_guide": "디자인 및 디스플레이 등의 강인함을 보여주는 아웃도어 비주얼을 전반부에 배치하고, 후반부에는 피트니스 및 AI 기능을 강조하는 구성으로 기획해 주세요.",
+    "copy_guide": "티타늄 실버와 티타늄 그레이 고유의 강인하고 미래지향적인 톤앤매너를 유지하며, 아웃도어 및 액티브 성능을 전문적이고 직관적인 어조로 설명해 주세요.",
+    "visual_guide": "물살이 일어나는 수중, 어두운 야간 트레일, 태양이 강렬한 야외 등 극한의 환경과 매칭하여 5,000니트 밝기와 강인한 방수 성능이 돋보이도록 연출해 주세요."
+  }
+}

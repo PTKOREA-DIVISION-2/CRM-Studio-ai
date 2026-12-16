@@ -1,0 +1,121 @@
+{
+  "target_id": "P1",
+  "persona": "10대 학생",
+  "mood": "HOT",
+  "product_name": "Galaxy Watch9",
+  "colors": "크림 #C2C2C0, 그라파이트 #2E3138, 실버 #575659",
+  "pods": [
+    {
+      "name": "디자인",
+      "key": "design",
+      "spec": "두께 8.6mm, 밴드 14g, 시그니처 쿠션 디자인, 다이내믹 러그 시스템, 에어 포켓 디자인이 적용된 스포츠 밴드, 최대 3,000니트 밝기의 사파이어 크리스탈 디스플레이",
+      "visual": "손목에 차고 달리는 역동적인 팔동작과 함께 노출되는 쿠션 디자인 워치"
+    },
+    {
+      "name": "배터리",
+      "key": "battery",
+      "spec": "배터리 용량 390mAh (40mm 모델 기준, 갤럭시 워치8 40mm 대비 20% 증가), 44mm 모델은 445mAh 배터리 탑재",
+      "visual": "하루 종일 충전 걱정 없이 아웃도어 활동을 즐기는 여유로운 모습"
+    },
+    {
+      "name": "성능",
+      "key": "performance",
+      "spec": "스냅드래곤® 웨어 엘리트 플랫폼 탑재, Wear OS by Google™ (Wear OS 7) 기반, 블루투스 6.0 및 LTE 연결 지원",
+      "visual": "손목을 올려 부드럽고 빠르게 작동하는 스마트 워치 화면을 주시하는 모습"
+    },
+    {
+      "name": "헬스",
+      "key": "health",
+      "spec": "바이오 액티브 센서 탑재, 수면 중 심박수·심박변이도·호흡수·피부 온도·혈중 산소포화도를 추적하는 생체 징후 기능, FDA 승인과 식약처 허가를 받은 수면 무호흡 징후 감지 소프트웨어, 수면 코칭, 에너지 점수, 신체 체력 지수, 일일 유산소 부하 측정, 혈압 측정 지원",
+      "visual": "아침에 눈을 떠 침대 위에서 수면 분석과 에너지 점수를 확인하는 평화로운 모습"
+    },
+    {
+      "name": "AI 및 갤럭시 경험",
+      "key": "ai_galaxy_experience",
+      "spec": "Google Gemini 탑재로 '손목 올려 말하기' 음성 명령 지원, 사진을 스마트하게 분석하는 '얼굴 사진' 워치 페이스, 스포츠 밴드·미스티 밴드·패브릭 밴드 등 다양한 밴드 조합 지원",
+      "visual": "러닝 도중 손목을 입 가까이 올려 음성으로 메시지를 보내는 액티브한 연출"
+    }
+  ],
+  "profile": {
+    "device_noun": "smartwatch with a cushion-shaped outer case and a round watch face",
+    "device_rules": "- Signature cushion-shaped case: the outer rim is a soft square with heavily rounded corners, while the inner bezel and screen are perfectly circular.\n- Body bezel material: matte metallic finish (such as aluminum or titanium), wrapping around the circular screen.\n- Two pill-shaped flat buttons on the right side of the frame.\n- Dynamic lug system: the strap connects seamlessly into the curved lugs of the cushion case, appearing integrated.\n- Strap: Sport band with dual ridges and air pocket details on the inner side, secured with a classic metal buckle.\n- No visible brand logos on the front or sides of the watch body.\n- Body color exactly [제품 컬러].",
+    "screen_rules": "Show abstract watch face UI containing simple radial rings, progress bars, circular metric icons, and geometric hands. No readable text or brand logos.",
+    "usage": "손목에 착용하고 운동을 하거나 일상 생활 중에 화면을 바라봄",
+    "person_rules": "- Worn snugly on either the left or right wrist, positioned slightly above the wrist bone.\n- When demonstrating '손목 올려 말하기' (Raise to Speak), the arm is raised with the watch face angled toward the person's face at a natural viewing distance.",
+    "check": "cushion-shaped outer case · perfectly circular screen · two flat buttons on the right side",
+    "edit_rules": "- Maintain the distinct cushion-shaped silhouette of the outer case wrapping a round face.\n- Preserve the exact placement and pill-shape of the two buttons on the right side.\n- Ensure the strap color exactly matches the specified [제품 컬러] (Cream, Graphite, or Silver) and retains the integrated lug connection.",
+    "photo_slots": [
+      {
+        "key": "watch_front_angled",
+        "label": "비스듬한 정면",
+        "caption": "[Product reference — ANGLED FRONT VIEW: showing the cushion-shaped case, round screen, side buttons on the right, and the integrated sport band.]",
+        "required": true
+      },
+      {
+        "key": "watch_on_wrist",
+        "label": "착용 샷",
+        "caption": "[Product reference — WORN ON WRIST: showcasing the scale of the watch face relative to a human wrist and the seamless strap integration.]",
+        "required": false
+      },
+      {
+        "key": "watch_front_flat",
+        "label": "수직 정면",
+        "caption": "[Product reference — FLAT FRONT VIEW: showing the circular UI screen directly from the front, with the strap extending straight up and down.]",
+        "required": false
+      },
+      {
+        "key": "color_lineup",
+        "label": "컬러 라인업 및 밴드",
+        "caption": "[Color and Band reference — Multiple units showing various strap colors and materials. Use only for strap design details and color matching.]",
+        "required": false
+      },
+      {
+        "key": "detail_clasp",
+        "label": "버클 상세",
+        "caption": "[Detail view — showing the clasp, buckle mechanism, and the side button profiles closely. Ignore the cropped layout.]",
+        "required": false
+      }
+    ],
+    "states": [
+      {
+        "key": "watch_front_angled",
+        "label": "비스듬한 정면",
+        "brief_hint": "비스듬한 각도에서 본 워치 본체와 밴드 전체의 입체적인 형태",
+        "rules": "# This view: ANGLED FRONT VIEW\n- The watch is shown at approximately a 30-to-45 degree angle, displaying both the circular screen and the thickness of the cushion-shaped body.\n- The two pill-shaped buttons on the right side are clearly visible.\n- The strap curves naturally as if wrapped around an invisible wrist.",
+        "shows_screen": true,
+        "orientation": "any",
+        "photos": [
+          "watch_front_angled"
+        ]
+      },
+      {
+        "key": "watch_on_wrist",
+        "label": "착용 상태",
+        "brief_hint": "손목에 착용한 상태의 워치 화면과 밴드",
+        "rules": "# This view: WORN ON WRIST\n- The watch is strapped securely around a human wrist.\n- The screen faces directly toward the camera or is slightly angled toward the user's face.\n- The strap wraps fully around the wrist, showing the seamless connection at the lugs.",
+        "shows_screen": true,
+        "orientation": "any",
+        "photos": [
+          "watch_on_wrist"
+        ]
+      },
+      {
+        "key": "watch_front_flat",
+        "label": "수직 정면",
+        "brief_hint": "화면을 정면에서 똑바로 바라본 상태",
+        "rules": "# This view: FLAT FRONT VIEW\n- The circular screen is positioned perfectly flat against the camera lens with no perspective distortion.\n- The strap extends vertically, showing the top and bottom portions relative to the center case.",
+        "shows_screen": true,
+        "orientation": "portrait",
+        "photos": [
+          "watch_front_flat"
+        ]
+      }
+    ],
+    "reference_color": "실버",
+    "color_slot": "color_lineup",
+    "copy_terms": "Galaxy Watch9, 시그니처 쿠션 디자인, 다이내믹 러그 시스템, 바이오 액티브 센서, 에너지 점수, 손목 올려 말하기",
+    "pod_guide": "스펙 레이아웃에 맞춰 디자인의 독창적인 외관과 헬스 케어의 정밀한 센서 UI가 강조되도록 이미지를 배치하십시오.",
+    "copy_guide": "쿠션 디자인과 다이내믹 러그 시스템 등 세련되면서도 실용적인 디자인 강점을 강조하고, 생체 징후와 수면 기능의 전문성을 신뢰감 있는 톤으로 전달합니다.",
+    "visual_guide": "액티브한 야외 러닝, 평온한 침실 수면 환경 등 헬스 기능에 걸맞은 자연스러운 일상적 라이프스타일 톤앤매너를 유지하십시오."
+  }
+}

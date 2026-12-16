@@ -1,0 +1,123 @@
+{
+  "target_id": "P1",
+  "persona": "주말에 장 봐서 한 주 식재료를 정리해 두는 30대 맞벌이 신혼부부",
+  "mood": "COLD",
+  "product_name": "RS84DG5602M9",
+  "colors": "젠틀실버",
+  "pods": [
+    {
+      "name": "에너지 절약",
+      "key": "energy_saving",
+      "spec": "846L 대용량, AI 절약 모드로 에너지 소비량 최대 15 % 절감(1단계 최대 10 %, 2단계 최대 15 % 선택 가능), AI 인버터 컴프레서 탑재로 자사 기존 컴프레서 대비 주 운전 영역 1,100 rpm에서 에너지 효율(EER) 약 15 % 개선, AI 인버터 컴프레서 무상수리 10년 보증 제공",
+      "visual": "미니멀한 주방 환경에 문이 닫힌 냉장고 전면이 차분하게 연출된 모습"
+    },
+    {
+      "name": "오토 오픈 도어",
+      "key": "auto_open_door",
+      "spec": "오토 오픈 도어 기능으로 도어부의 센서를 가볍게 터치하면 도어가 자동으로 열림, SmartThings 앱을 통해 '꺼짐/살짝 열림/활짝 열림' 중 기호에 맞게 선택 가능",
+      "visual": "사용자의 손가락 끝이 도어 센서 부근에 가볍게 닿으며 문이 살짝 자동으로 열리는 순간"
+    },
+    {
+      "name": "수납과 신선도",
+      "key": "storage_freshness",
+      "spec": "푸드 쇼케이스 적용으로 냉기손실을 최대 55 %까지 차단(냉장실 인케이스 도어 오픈 대비 쇼케이스 도어 오픈 기준), 메탈쿨링 도어로 내부 온도 변화 최소화, ±0.5℃ 정온 냉장 기술로 미세한 온도 변화를 최소화하여 식재료의 신선함 유지",
+      "visual": "우측 상단의 푸드 쇼케이스 도어가 열려 내부의 메탈 쿨링 커버와 깔끔하게 정돈된 음료 수납 공간이 보이는 모습"
+    },
+    {
+      "name": "청정 및 편의",
+      "key": "convenience",
+      "spec": "트위스트 아이스메이커 탑재로 손잡이를 돌려 아래 얼음 그릇으로 바로 이동(큐브 아이스 최대 저빙량 2.9kg), 솔라파워탈취기 적용으로 메틸메르캅탄 탈취성능 70 % 이상 탈취 성능 구현, SmartThings Home Care 기능으로 사용 패턴 분석 및 상태 점검 가능",
+      "visual": "양쪽 도어가 활짝 열려 내부의 정돈된 수납 구조와 좌측 칸의 트위스트 아이스메이커가 잘 드러난 모습"
+    },
+    {
+      "name": "디자인",
+      "key": "design",
+      "spec": "리얼 플랫 도어 스타일, 고급스러운 메탈 소재의 플랫 도어로 미니멀 트렌드 반영, 심플한 외관에 실용성을 더한 3도어 구조",
+      "visual": "모던한 주방 가구장 사이에 빌트인처럼 깔끔하고 평평하게 맞춘 젠틀실버 3도어 냉장고의 외관"
+    }
+  ],
+  "profile": {
+    "device_noun": "3-door side-by-side refrigerator",
+    "device_rules": "- Silhouette: Tall rectangular cabinet with sharp 90-degree corners and flat panels.\n- Doors: A 3-door configuration. Left side is a single full-height door. Right side is divided horizontally into two separate doors (upper showcase door and lower freezer/fridge door) with a distinct horizontal gap line.\n- Handles: No protruding handles. Sleek, dark vertical pocket groove runs down the center junction between the left and right doors.\n- Color and Material: Front doors are finished in matte [제품 컬러] metallic texture. The cabinet body sides are slightly darker textured grey.\n- Logo: A very subtle \"SAMSUNG\" logo printed horizontally near the top-right corner of the upper-right door.",
+    "screen_rules": "",
+    "usage": "주방 공간에 배치하여 사용하며, 가벼운 터치로 문을 열거나 푸드 쇼케이스를 통해 식재료를 보관하고 꺼냄",
+    "person_rules": "- A hand lightly touching the sensor area on the side edge of the door to activate 'Auto Open Door' function.\n- A person standing next to the refrigerator with the Food Showcase open, reaching in to take a beverage container.",
+    "check": "3-door structure with horizontal division on the right side · flat metallic panels · no protruding handles",
+    "edit_rules": "- Do not change the 3-door layout (one full-height left door, two vertically split right doors).\n- Preserve the matte metallic [제품 컬러] finish on all front doors.\n- Keep the vertical recessed pocket handle channel in the center.\n- Ensure all outer corners of the doors are perfectly square and flat.",
+    "photo_slots": [
+      {
+        "key": "front_closed",
+        "label": "정면 문 닫힘",
+        "caption": "[Product reference - FRONT VIEW, ALL DOORS CLOSED: 3-door structure with one long left door and two split right doors. Matte metallic finish.]",
+        "required": true
+      },
+      {
+        "key": "angled_closed_left",
+        "label": "좌측 사선 문 닫힘",
+        "caption": "[Product reference - ANGLED VIEW from the left, doors closed. Showing the left side panel of the cabinet.]",
+        "required": false
+      },
+      {
+        "key": "angled_closed_right",
+        "label": "우측 사선 문 닫힘",
+        "caption": "[Product reference - ANGLED VIEW from the right, doors closed. Showing the right side panel of the cabinet.]",
+        "required": false
+      },
+      {
+        "key": "showcase_open",
+        "label": "푸드 쇼케이스 열림",
+        "caption": "[Product reference - SHOWCASE OPEN: Only the outer layer of the upper-right door is swung open, revealing the inner shelves and the 'Metal Cooling' plate on the inner door panel. Other doors remain closed.]",
+        "required": true
+      },
+      {
+        "key": "all_doors_open",
+        "label": "모든 문 열림",
+        "caption": "[Product reference - ALL DOORS OPEN: Both left and right main doors are fully open at 180 degrees, showing the complete inner layout, drawers, and 'All-Around Cooling' text on the back wall.]",
+        "required": true
+      }
+    ],
+    "states": [
+      {
+        "key": "closed",
+        "label": "문 닫힘",
+        "brief_hint": "모든 문이 닫혀 전면 메탈 도어의 리얼 플랫 스타일이 보이는 상태",
+        "rules": "# This view: ALL DOORS CLOSED\n- Show the refrigerator completely closed, highlighting the flat, minimalist front panels.\n- The horizontal division line is clearly visible on the right half, splitting it into upper and lower doors.\n- The center vertical channel handles are dark and flush.",
+        "shows_screen": false,
+        "orientation": "any",
+        "photos": [
+          "front_closed",
+          "angled_closed_left",
+          "angled_closed_right"
+        ]
+      },
+      {
+        "key": "showcase_open",
+        "label": "푸드 쇼케이스 열림",
+        "brief_hint": "우측 상단 쇼케이스 문만 열려 내부 수납과 메탈쿨링 도어가 보이는 상태",
+        "rules": "# This view: SHOWCASE OPEN\n- Only the outer frame of the top-right door is open, showing the inside door shelves filled with bottles or jars.\n- The back of this open door panel features a dark rectangular 'Metal Cooling' metal plate.\n- The left door and bottom-right door remain firmly closed.",
+        "shows_screen": false,
+        "orientation": "any",
+        "photos": [
+          "showcase_open"
+        ]
+      },
+      {
+        "key": "fully_open",
+        "label": "전체 도어 열림",
+        "brief_hint": "양쪽 문이 완전히 열려 내부 칸막이, 트위스트 아이스메이커 및 서랍이 보이는 상태",
+        "rules": "# This view: ALL DOORS FULLY OPEN\n- Refrigerator doors are opened wide, showing the interior compartments.\n- Left side (freezer) features multiple shelves and transparent drawers, including a 'Twist Ice Maker' unit on one of the shelves.\n- Right side (fridge) features spacious shelves with 'All-Around Cooling' written on the top rear wall.",
+        "shows_screen": false,
+        "orientation": "landscape",
+        "photos": [
+          "all_doors_open"
+        ]
+      }
+    ],
+    "reference_color": "젠틀실버",
+    "color_slot": null,
+    "copy_terms": "AI 절약 모드, SmartThings, 푸드 쇼케이스, 메탈쿨링 도어, 트위스트 아이스메이커, 솔라파워탈취기",
+    "pod_guide": "리얼 플랫 3도어의 고급스러운 메탈 디자인을 메인으로 강조하며, 오토 오픈 도어와 내부 수납(쇼케이스)의 기능적 특장점을 순서대로 연출합니다.",
+    "copy_guide": "메탈 소재의 플랫 도어와 미니멀한 3도어 디자인을 세련되게 표현해 주세요. 오토 오픈 도어 및 에너지 소비량 절감 기술을 신뢰감 있게 전달합니다.",
+    "visual_guide": "고급스럽고 모던한 현대식 주방 인테리어를 배경으로 하며, 젠틀실버 메탈 특유의 은은한 광택과 3도어 특유의 정갈한 라인을 깔끔하게 표현합니다."
+  }
+}

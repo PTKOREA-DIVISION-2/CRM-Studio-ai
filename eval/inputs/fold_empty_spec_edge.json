@@ -1,0 +1,123 @@
+{
+  "target_id": "P1",
+  "persona": "주말마다 카페에서 사진을 정리하고 기록하는 20대 직장인",
+  "mood": "WARM",
+  "product_name": "Galaxy Z Fold",
+  "colors": "라벤더, 그라파이트, 크림, 피스타치오",
+  "pods": [
+    {
+      "name": "디자인",
+      "key": "design",
+      "spec": "201g, 펼친 두께 4.5mm, 8세대에 걸친 폴더블 혁신, 세계에서 가장 가벼운 폴더블, 플렉스 티타늄(디스플레이 하단 이중 티타늄 층), 아머 플렉스힌지, 넓어진 베젤 간격, 아머 알루미늄 프레임, 코닝® 고릴라® 글래스",
+      "visual": "제품 단독 또는 한 손에 쥔 클로즈업"
+    },
+    {
+      "name": "디스플레이",
+      "key": "display",
+      "spec": "커버 10:16 비율, 메인 4:3 비율, 3,000nits, 빛 반사 방지, 갤럭시 폴드 시리즈 사상 가장 평평하게 펼쳐짐, 접힌 상태 138.4mm·펼친 상태 193.2mm 화면",
+      "visual": "펼친 화면으로 콘텐츠 감상"
+    },
+    {
+      "name": "성능",
+      "key": "performance",
+      "spec": "갤럭시용 스냅드래곤® 8 Elite 5세대(CPU·GPU·NPU 통합), 4,800mAh, 연속 재생 하루 최대 26시간, 30분 만에 최대 63% 고속 충전, 12GB·16GB 메모리, 256GB·512GB·1TB 저장 공간",
+      "visual": "작업 또는 이동 중 장면"
+    },
+    {
+      "name": "카메라",
+      "key": "camera",
+      "spec": "",
+      "visual": "접은 상태를 가로로 쥐고 촬영하는 장면"
+    },
+    {
+      "name": "Now nudge",
+      "key": "nudge",
+      "spec": "",
+      "visual": "일상 상황 속 인물(얼굴 비노출)"
+    }
+  ],
+  "profile": {
+    "device_noun": "book-style foldable phone",
+    "device_rules": "- Flat, squared aluminum frame; the long sides are straight all the way to the corners.\n- Corners: all four outer corners share one tight radius of about 1/30 of the body height —\n  nearly square, much tighter than an ordinary smartphone. Never soft or pill-shaped, never sharp 90°.\n  Screen corners follow with a slightly smaller radius.\n- Body color exactly [제품 컬러], matte. Light may rim the edges but never changes the body color.\n- Fully closed or fully flat open only — never half folded. No stylus.",
+    "screen_rules": "Show [화면 콘텐츠] as abstract UI: grey placeholder bars, colored blocks, image tiles.\nNo readable text, numbers, prices, or app/brand logos. Games and videos are generic original scenes.",
+    "usage": "",
+    "person_rules": "",
+    "check": "the side named above facing the camera · its own proportion · tight equal corners",
+    "edit_rules": "- The phone must stay exactly the device shown in the other attached official product images:\n  same silhouette and proportion, same tight corner radius (about 1/30 of the body height),\n  exactly 2 rear lenses plus one LED flash, same body color.\n- Keep the same side (front screen or back) facing the camera as in the image to edit.",
+    "photo_slots": [
+      {
+        "key": "closed_front",
+        "label": "접은 앞면",
+        "caption": "[Product reference — CLOSED, FRONT side: cover screen with punch-hole camera.]",
+        "required": true
+      },
+      {
+        "key": "closed_back",
+        "label": "접은 뒷면",
+        "caption": "[Product reference — CLOSED, BACK side: matte back panel with the two-lens camera island.]",
+        "required": true
+      },
+      {
+        "key": "closed_views",
+        "label": "접은 상태 측면·뒷면·앞면",
+        "caption": "[Measurement sheet — this is ONE single device photographed three times (side, back, front) for thickness and frame shape only. These are NOT separate phones. Never reproduce this side-by-side layout.]",
+        "required": false
+      },
+      {
+        "key": "unfolded",
+        "label": "펼친 상태",
+        "caption": "[Product reference — FULLY UNFOLDED, inner main screen side. One flat device.]",
+        "required": true
+      },
+      {
+        "key": "color_lineup",
+        "label": "컬러 라인업",
+        "caption": "[Color swatch only — several units in different body colors. Take ONLY the requested body color. Ignore how many devices there are, their arrangement, and their angle.]",
+        "required": false
+      }
+    ],
+    "states": [
+      {
+        "key": "closed_front",
+        "label": "접은 앞면",
+        "brief_hint": "접은 상태, 커버 화면이 보임",
+        "rules": "# This view: CLOSED, FRONT\n- We see the cover screen with a small punch-hole selfie camera at the top center.\n  The back and the rear cameras are not visible.\n- Proportion of a credit card: upright, width = 0.63 × height; held sideways, height = 0.63 × width.\n  Shorter and wider than an ordinary smartphone — never a tall narrow bar.\n- Size: 77 mm wide, narrower than an adult palm (about 100 mm).\n- Thin, even bezels on all four sides.",
+        "shows_screen": true,
+        "orientation": "any",
+        "photos": [
+          "closed_front",
+          "closed_views"
+        ]
+      },
+      {
+        "key": "closed_back",
+        "label": "접은 뒷면",
+        "brief_hint": "접은 상태, 뒷면과 카메라 섬이 보이고 화면은 안 보임. 사진을 찍는 장면이면 보는 사람은 렌즈 앞(피사체 쪽)에 있음",
+        "rules": "# This view: CLOSED, BACK\n- We see the matte back panel and the camera island. The screen faces away:\n  no screen, viewfinder, or UI anywhere in the image.\n- If someone is taking a photo with it, we stand in front of the lens, looking at the back.\n- Proportion of a credit card: upright, width = 0.63 × height; held sideways, height = 0.63 × width.\n  Shorter and wider than an ordinary smartphone — never a tall narrow bar.\n- Size: 77 mm wide, narrower than an adult palm (about 100 mm).\n- Camera island: one vertical capsule with semicircular ends near the top-left corner (upright),\n  the SAME matte color as the back, nearly flush — not a glossy black module.\n  Inside it: exactly two equal circular lenses stacked vertically, and one small flash dot below them.\n  The flash is not a lens. No logo on the back.",
+        "shows_screen": false,
+        "orientation": "any",
+        "photos": [
+          "closed_back",
+          "closed_views"
+        ]
+      },
+      {
+        "key": "unfolded",
+        "label": "펼친 상태",
+        "brief_hint": "완전히 펼친 상태, 큰 안쪽 화면이 보임",
+        "rules": "# This view: FULLY UNFOLDED\n- One flat slab showing the large inner screen. The back is not visible.\n  Not two phones side by side, not a V shape, no visible crease.\n- Wider than tall: width = 1.29 × height, close to a 4:3 photo — a small square-ish tablet, not a wide 16:9 tablet.\n- Small punch-hole camera near the top right of the screen. Thin, even bezels.\n- Size: 158 mm wide, about 1.5 adult palms; held with two hands.",
+        "shows_screen": true,
+        "orientation": "landscape",
+        "photos": [
+          "unfolded"
+        ]
+      }
+    ],
+    "reference_color": "라벤더",
+    "color_slot": "color_lineup",
+    "copy_terms": "\"Now nudge\", \"ProVisual Engine\", \"스냅드래곤® 8 Elite 5세대\", \"나이토그래피\", \"플렉스 티타늄\", \"아머 플렉스힌지\"",
+    "pod_guide": "",
+    "copy_guide": "",
+    "visual_guide": ""
+  }
+}

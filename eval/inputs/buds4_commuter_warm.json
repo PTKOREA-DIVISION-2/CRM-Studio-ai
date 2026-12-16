@@ -1,0 +1,143 @@
+{
+  "target_id": "P1",
+  "persona": "출퇴근 지하철에서 음악·팟캐스트를 듣는 20대 사회초년생",
+  "mood": "WARM",
+  "product_name": "Galaxy Buds4 Pro",
+  "colors": "화이트, 블랙, 핑크 골드",
+  "pods": [
+    {
+      "name": "디자인",
+      "key": "design",
+      "spec": "리얼 메탈 블레이드, 인체공학적 설계로 편안하고 안정적인 밀착감, 반투명 커버가 적용된 콤팩트하고 가벼운 충전 케이스, IP57 등급의 방수 및 방진 지원",
+      "visual": "반투명 커버가 열린 콤팩트한 케이스와 리얼 메탈 블레이드가 강조된 이어버드가 공중에 감각적으로 배치된 모습"
+    },
+    {
+      "name": "사운드",
+      "key": "sound",
+      "spec": "진동판 크기가 19.8% 더 커진 베젤리스 우퍼와 정밀한 트위터를 갖춘 2-way 스피커, 각 드라이버에 전용 앰프가 탑재된 듀얼 앰프, 24-bit / 96kHz 초고음질 오디오를 전송하는 Samsung Seamless Codec(SSC) 지원, 귀의 모양과 착용 방식에 맞춰 음색을 조정하는 적응형 이퀄라이저, 3차원 공간감의 360 오디오",
+      "visual": "귀에 안정적으로 밀착된 이어버드 주변으로 초고음질 2-way 스피커 음파를 상징하는 투명하고 세련된 그래픽 라인이 퍼져나가는 연출"
+    },
+    {
+      "name": "소음제어",
+      "key": "noise_control",
+      "spec": "실시간으로 주변 소음을 차단하는 액티브 노이즈 캔슬링(ANC), ANC 강도를 1단계부터 5단계까지 조절 가능, 주위 환경에 맞춰 ANC와 주변 소리 듣기 수준을 실시간 조정하는 소음 제어 최적화, 사용자가 말을 시작하면 주변 소리 듣기 모드로 자동 전환되는 대화 감지, 경보음을 인지해 자동으로 주변 소리 듣기 모드로 전환되는 사이렌 감지",
+      "visual": "복잡한 도심 배경이 살짝 흐려지며, 귀에 꽂힌 이어버드 주변으로 소음이 완벽히 차단되는 정적이고 차분한 공간 무드 연출"
+    },
+    {
+      "name": "통화품질",
+      "key": "call_quality",
+      "spec": "6개의 마이크(각 이어버드당 3개)로 목소리를 선명하게 포착, 강화된 딥 뉴럴 네트워크(DNN) 기술로 배경 소음 분리, 최대 16kHz 대역폭의 슈퍼 와이드밴드(SWB) 통화를 통한 선명하고 깨끗한 통화",
+      "visual": "바람이 부는 야외에서 인물이 귀에 이어버드를 착용한 채 미소를 지으며 선명한 목소리로 통화하는 편안한 일상 장면"
+    },
+    {
+      "name": "연결제어",
+      "key": "control",
+      "spec": "검지 손가락으로 누르거나 스와이프하여 볼륨과 미디어를 제어하는 핀치 컨트롤, 고개를 끄덕이거나 흔들어 전화를 제어하는 헤드 제스처, 손을 쓰지 않고 주요 기능을 제어하는 음성 명령, 케이스를 열면 단숨에 페어링되는 이지 페어링, 기기 간 오디오를 자동으로 전환해 주는 오토 스위치, One UI 8.5 연동 지원",
+      "visual": "인물이 검지와 엄지손가락으로 귀에 꽂힌 이어버드의 메탈 블레이드 측면을 가볍게 핀치 제스처하여 볼륨을 조절하는 클로즈업 샷"
+    },
+    {
+      "name": "배터리",
+      "key": "battery",
+      "spec": "ANC ON 기준 음악 재생 최대 6시간(충전 케이스와 함께 사용 시 최대 26시간), ANC ON 기준 통화 시간 최대 4.5시간(충전 케이스와 함께 사용 시 최대 20시간), 충전 케이스 무선 충전 지원",
+      "visual": "무선 충전 패드 위에 올려진 닫힌 충전 케이스와 그 옆에 놓인 이어버드가 은은한 빛을 받으며 충전 중인 모습"
+    },
+    {
+      "name": "AI경험",
+      "key": "ai_experience",
+      "spec": "Galaxy AI가 지원하는 통역 기능으로 스마트폰과 연동한 실시간 통역 지원, 빅스비와 같은 AI 에이전트 음성 호출 지원",
+      "visual": "스마트폰을 손에 든 인물이 이어버드를 착용한 채 자연스럽게 실시간 통역 및 음성 명령 기능을 사용하는 세련된 비즈니스 또는 여행 장면"
+    }
+  ],
+  "profile": {
+    "device_noun": "wireless earbuds with a charging case",
+    "device_rules": "- Earbuds: An in-ear body with a soft silicone eartip and a straight, flat-sided stem called the Blade. The outer surface of the Blade has a flat, vertical brushed metal strip, while the rest of the earbud body is matte [제품 컬러]. A circular mesh microphone grille is located at the top of the outer Blade strip. The inner side of the stem features a subtle pinch control sensor indentation.\n- Charging case: A compact, rounded square-ish clamshell container with a semi-transparent, tinted lid and a matte [제품 컬러] base. Inside, two dedicated slots perfectly hold the earbuds vertically with their stems facing forward. A small LED indicator sits below the laser-etched \"SAMSUNG\" logo on the front of the case base.",
+    "screen_rules": "",
+    "usage": "귀에 꽂아 음악을 듣거나 통화를 하고, 손가락으로 줄기를 핀치 제스처하여 조작하거나 반투명 케이스에 넣어 보관 및 충전함",
+    "person_rules": "- Earbuds worn in ears: Ensure the earbud is nestled securely in the concha of the ear, with the vertical Blade stem pointing downwards along the jawline. Only the outer Blade and earpiece are partially visible.\n- Pinch gesture: A hand brings the index finger and thumb together to gently pinch the flat sides of the earbud stem (the Blade) to adjust settings.\n- Holding the case: The compact charging case is held in the palm of one hand, or a thumb flips open the semi-transparent lid.",
+    "check": "brushed metal strip on the outer stem · semi-transparent case lid · vertical slot insertion",
+    "edit_rules": "- The earbuds and case must maintain the exact shape, proportions, and details shown in the official product images.\n- Do not change the [제품 컬러] color of the earbud body and case base.\n- Maintain the brushed metal texture on the outer stem and the semi-transparent property of the case lid.",
+    "photo_slots": [
+      {
+        "key": "earbuds_front",
+        "label": "이어버드 정면",
+        "caption": "[Product reference — EARBUDS, FRONT view showing the outer brushed metal Blade strip and top circular mesh grille.]",
+        "required": true
+      },
+      {
+        "key": "earbud_side",
+        "label": "이어버드 측면",
+        "caption": "[Product reference — EARBUD, SIDE view showing the transition from the ear tip to the angled body and flat stem.]",
+        "required": true
+      },
+      {
+        "key": "case_open_front",
+        "label": "케이스 열린 정면",
+        "caption": "[Product reference — OPEN CASE, FRONT view showing the earbuds standing inside, the semi-transparent lid, and the logo on the base.]",
+        "required": true
+      },
+      {
+        "key": "details_macro",
+        "label": "디테일 확대",
+        "caption": "[Product reference — MACRO view of the circular mesh grille and the metallic edge of the Blade.]",
+        "required": false
+      },
+      {
+        "key": "case_open_angled",
+        "label": "케이스 열린 사선",
+        "caption": "[Product reference — OPEN CASE, ANGLED view showing the depth of the case, the inner cradle, and floating earbuds.]",
+        "required": false
+      },
+      {
+        "key": "color_lineup_black",
+        "label": "블랙 컬러 라인업",
+        "caption": "[Color reference — BLACK version showing the dark tinted lid, black earbud bodies, and dark metal Blade strips.]",
+        "required": false
+      },
+      {
+        "key": "color_lineup_pink",
+        "label": "핑크 골드 컬러 라인업",
+        "caption": "[Color reference — PINK GOLD version showing the warm pink-tinted lid, pink-gold earbud bodies, and matching metal Blade strips.]",
+        "required": false
+      },
+      {
+        "key": "earbud_inner",
+        "label": "이어버드 안쪽",
+        "caption": "[Product reference — EARBUD, INNER view showing the eartip opening, inner charging contacts, and pinch sensor area on the stem.]",
+        "required": false
+      }
+    ],
+    "states": [
+      {
+        "key": "earbuds_only",
+        "label": "이어버드 단독",
+        "brief_hint": "충전 케이스 없이 한 쌍 또는 단일 이어버드가 공중에 뜨거나 놓여 있는 상태",
+        "rules": "# This view: EARBUDS ONLY\n- We see a pair of earbuds (left and right) or a single earbud. The charging case is not visible.\n- Focus on the sleek, ergonomic form: the contrast between the matte [제품 컬러] body and the shiny brushed metal vertical Blade strip.\n- The silicone eartip must point inwards/sideways, matching the ear canal angle.",
+        "shows_screen": false,
+        "orientation": "any",
+        "photos": [
+          "earbuds_front",
+          "earbud_side",
+          "earbud_inner"
+        ]
+      },
+      {
+        "key": "case_open_with_earbuds",
+        "label": "케이스 열린 상태 (이어버드 수납)",
+        "brief_hint": "케이스가 열려 있고 안쪽에 이어버드가 수납되어 있거나 바로 위로 떠 있는 상태",
+        "rules": "# This view: OPEN CASE WITH EARBUDS\n- The charging case is open, showing the cradle inside.\n- The semi-transparent lid is flipped up, revealing its translucent quality.\n- The earbuds are either docked vertically inside their slots with the metal Blade facing forward, or slightly hovering directly above the slots.\n- The \"SAMSUNG\" logo and the single LED dot are visible on the front of the lower base.",
+        "shows_screen": false,
+        "orientation": "any",
+        "photos": [
+          "case_open_front",
+          "case_open_angled"
+        ]
+      }
+    ],
+    "reference_color": "화이트",
+    "color_slot": "color_lineup_black",
+    "copy_terms": "Galaxy Buds4 Pro, Galaxy AI, 리얼 메탈 블레이드, 핀치 컨트롤, SSC, Samsung Seamless Codec, ANC, DNN, SWB, One UI 8.5",
+    "pod_guide": "디자인 및 제어(핀치 컨트롤, 제스처) 중심의 이미지에는 인물 착용 샷이나 손 동작을 적극 배치하고, 사운드 및 ANC 스펙 영역에서는 귀에 밀착된 클로즈업 샷과 추상적인 음향 그래픽 요소를 조화롭게 연출합니다.",
+    "copy_guide": "Galaxy Buds4 Pro의 핵심 디자인 요소인 '리얼 메탈 블레이드'와 '반투명 커버'의 세련된 실루엣을 강조하고, 'Galaxy AI'를 통한 스마트한 사용 경험을 자연스럽게 녹여냅니다.",
+    "visual_guide": "제품의 메탈릭한 텍스처와 반투명 재질감을 살릴 수 있는 은은하고 세련된 스튜디오 라이팅을 사용합니다. 과도한 네온 그래픽은 피하고, 사운드와 AI 기능은 미니멀하고 투명한 공간적 그래픽 레이어로 시각화합니다."
+  }
+}
